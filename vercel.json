@@ -1,12 +1,4 @@
 {
-  "buildCommand": "pnpm run build",
-  "outputDirectory": "artifacts/ss-rubbers/dist/public",
-  "installCommand": "pnpm install",
-  "framework": null,
-  "build": {
-    "env": {
-      "NODE_ENV": "production",
-      "BASE_PATH": "/"
-    }
-  }
+  "buildCommand": "pnpm --filter @workspace/ss-rubbers run build",
+  "outputDirectory": "artifacts/ss-rubbers/dist/public"
 }
